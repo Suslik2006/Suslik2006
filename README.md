@@ -73,6 +73,26 @@ through small web projects.
 <a href="https://github.com/Suslik2006/zakrivayuschiy-teg-f"><img src="https://img.shields.io/badge/Код_·_Code-30363D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Посмотреть код" width="152" height="35"></a>
 </td>
 </tr>
+  <tr>
+<td colspan="2" align="center">
+<h3>💞 Рядом · Time Together</h3>
+<p>
+Веб-приложение для совместного планирования досуга.
+Поиск фильмов, игр, книг и мест с синхронизацией между устройствами.<br>
+A web app for planning time together.
+Discover movies, games, books and places with cross-device synchronization.
+</p>
+<p>
+<code>HTML</code>
+<code>CSS</code>
+<code>JavaScript</code>
+<code>Cloudflare Workers</code>
+<code>Cloudflare D1</code>
+</p>
+<a href="https://suslik2006.github.io/time-together/"><img src="https://img.shields.io/badge/Демо_·_Demo-2563EB?style=for-the-badge" alt="Открыть демо" width="144" height="35"></a>
+<a href="https://github.com/Suslik2006/time-together"><img src="https://img.shields.io/badge/Код_·_Code-30363D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Посмотреть код" width="152" height="35"></a>
+</td>
+</tr>
 </table>
 
 ---
