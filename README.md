@@ -19,6 +19,12 @@
   <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" height="48">
 </p>
 
+### ⚛️ Фреймворки и библиотеки · Frameworks & Libraries
+
+<p>
+  <img src="https://skillicons.dev/icons?i=angular,react" alt="Angular, React" height="48">
+</p>
+
 ### 👨‍💻 Обо мне · About me
 
 Изучаю веб-разработку, собираю учебные проекты
