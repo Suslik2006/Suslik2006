@@ -27,6 +27,12 @@
   <img src="https://skillicons.dev/icons?i=angular,react" alt="Angular, React" height="48">
 </p>
 
+### ⚙️ Инструменты · Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" alt="Git, GitHub, Docker, VS Code" height="48">
+</p>
+
 ### 👨‍💻 Обо мне · About me
 
 Изучаю веб-разработку, собираю учебные проекты
