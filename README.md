@@ -5,6 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=440&lines=Learning+web+development;HTML+%C2%B7+CSS+%C2%B7+JavaScript;Building+one+project+at+a+time" alt="Learning web development. HTML, CSS, JavaScript. Building one project at a time.">
 </p>
 
+
 <p align="center">
   🎓 Студент PSU · PSU student<br>
   🌱 Изучаю веб-разработку · Learning web development
@@ -15,8 +16,9 @@
 
 ### 🛠️ Стек · Tech stack
 
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" height="48">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts" alt="HTML, CSS, JavaScript, TypeScript" height="48">
 </p>
 
 ### ⚛️ Фреймворки и библиотеки · Frameworks & Libraries
