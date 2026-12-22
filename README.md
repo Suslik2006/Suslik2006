@@ -30,7 +30,7 @@
 ### ⚙️ Инструменты · Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" alt="Git, GitHub, Docker, VS Code" height="48">
+  <img src="https://skillicons.dev/icons?i=git,github,vite,docker,vscode,figma" alt="Git, GitHub, Vite, Docker, VS Code, Figma" height="48">
 </p>
 
 ### 👨‍💻 Обо мне · About me
